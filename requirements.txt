@@ -1,0 +1,24 @@
+# Core Automation
+playwright==1.40.0
+selenium==4.16.0
+
+# CLI Framework
+click==8.1.7
+
+# Configuration & Data
+pyyaml==6.0.1
+python-dotenv==1.0.0
+
+# Logging
+structlog==24.1.0
+colorama==0.4.6
+
+# Testing
+pytest==7.4.3
+pytest-playwright==0.4.4
+pytest-cov==4.1.0
+pytest-timeout==2.2.0
+
+# Utilities
+requests==2.31.0
+python-dateutil==2.8.2

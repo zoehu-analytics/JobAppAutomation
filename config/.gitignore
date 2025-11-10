@@ -1,0 +1,4 @@
+# Ignore actual user profiles (keep only template)
+user_profile.json
+*.json
+!user_profile.template.json

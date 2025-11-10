@@ -1,0 +1,86 @@
+{
+  "_comment": "Copy this file to user_profile.json and fill in your information",
+  "personal": {
+    "first_name": "John",
+    "last_name": "Doe",
+    "email": "john.doe@email.com",
+    "phone": "+1-555-123-4567",
+    "address": {
+      "street": "123 Main St",
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": "94102",
+      "country": "USA"
+    },
+    "linkedin": "https://linkedin.com/in/johndoe",
+    "website": "https://johndoe.com"
+  },
+  "education": [
+    {
+      "degree": "Bachelor of Science",
+      "field": "Computer Science",
+      "school": "University of California, Berkeley",
+      "location": "Berkeley, CA",
+      "start_date": "2016-08",
+      "end_date": "2020-05",
+      "graduation_year": "2020",
+      "gpa": "3.8",
+      "currently_enrolled": false
+    },
+    {
+      "degree": "Master of Science",
+      "field": "Computer Science",
+      "school": "Stanford University",
+      "location": "Stanford, CA",
+      "start_date": "2020-09",
+      "end_date": "2022-06",
+      "graduation_year": "2022",
+      "gpa": "3.9",
+      "currently_enrolled": false
+    }
+  ],
+  "work_experience": [
+    {
+      "company": "Tech Corp",
+      "title": "Software Engineer",
+      "location": "San Francisco, CA",
+      "start_date": "2022-07",
+      "end_date": "present",
+      "current": true,
+      "description": "Developed web applications using React and Node.js"
+    },
+    {
+      "company": "Startup Inc",
+      "title": "Software Engineering Intern",
+      "location": "Palo Alto, CA",
+      "start_date": "2021-06",
+      "end_date": "2021-08",
+      "current": false,
+      "description": "Built backend APIs with Python and Django"
+    }
+  ],
+  "work_authorization": {
+    "us_authorized": true,
+    "requires_sponsorship": false,
+    "citizenship": "USA"
+  },
+  "demographics": {
+    "decline_to_answer": true,
+    "gender": "",
+    "ethnicity": "",
+    "veteran_status": "",
+    "disability_status": ""
+  },
+  "preferences": {
+    "willing_to_relocate": true,
+    "remote_work_preference": "hybrid",
+    "expected_salary_min": 120000,
+    "expected_salary_max": 180000,
+    "available_start_date": "2024-01-01"
+  },
+  "documents": {
+    "resume_path": "/path/to/your/resume.pdf",
+    "cover_letter_path": "/path/to/your/cover_letter.pdf",
+    "transcript_path": ""
+  }
+}
